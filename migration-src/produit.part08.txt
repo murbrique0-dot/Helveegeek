@@ -1,0 +1,39 @@
+rs doivent être testés avant toute promesse de compatibilité.','Accessoires':'Un accessoire pratique doit rester stable, simple à installer et adapté à l’espace de jeu. Les dimensions, la résistance et les matériaux seront confirmés après prototype.','Éclairage gaming':'L’objectif est de créer une ambiance personnalisable autour du bureau ou de la zone de jeu. Les effets lumineux, commandes, alimentation, stabilité et conformité électrique restent à valider.','Chaises gaming':'Le confort dépend du soutien du dos, de l’assise, des réglages et de la stabilité. La charge maximale, les mécanismes et la durabilité doivent être testés avant de retenir un modèle.','Casques gaming':'Le choix devra privilégier le confort sur la durée, un son équilibré et un microphone clair. La connexion, les appareils compatibles, le volume maximal et la sécurité auditive restent à vérifier.','Petits sacs gaming':'Le format doit protéger les accessoires sans être encombrant. Les compartiments, coutures, fermetures, rembourrage et confort de transport seront évalués sur un prototype.','Rangement & protection gaming':'Le rangement doit maintenir chaque accessoire en place et éviter les frottements. La capacité réelle, les dimensions intérieures et la protection contre les chocs devront être testées.'};const useText=categoryDetails[x[1]]||'Concept pensé pour compléter un espace gaming avec une utilisation simple et pratique. Les dimensions, matériaux et performances seront confirmés lors de la sélection du prototype.';content.innerHTML='<section class=product><div class=gallery><div class=photo><img id=mainProductPhoto src='+JSON.stringify(imageUrl)+' alt='+JSON.stringify('Visuel conceptuel HELVEEGEEK '+x[0])+'></div><div class=thumbs aria-label=Vues du produit><button class=thumb active type=button data-view=main aria-label=Vue complète><img src='+JSON.stringify(imageUrl)+' alt=Vue complète></button><button class=thumb type=button data-view=detail aria-label=Vue rapprochée><img src='+JSON.stringify(imageUrl)+' alt=Vue rapprochée></button><button class=thumb type=button data-view=detail2 aria-label=Autre détail><img src='+JSON.stringify(imageUrl)+' alt=Autre détail></button></div><div class=view-label>'+t.extraText+'</div></div><div class=info><div class=category>'+(cats[lang][ci]||x[1])+'</div><h1>'+x[0]+'</h1><h2>'+t.desc+'</h2><p class=description>'+desc+'</p><div class=spec><strong>'+t.spec+'</strong><p>'+spec+'</p></div><div class=price>'+price+'</div><div class=muted>'+t.price+'</div><div class=supplier><h2>'+t.supplier+'</h2><p>'+t.pending+'</p></div><div class=section><strong>'+t.status+'</strong><p>'+t.statusText+'</p></div><p class=muted>'+caution+'</p></div></section><section class=detail-extra><h2>À propos de ce concept</h2><p>'+useText+'</p><div class=detail-points><div class=detail-point><strong>Utilisation prévue</strong>'+desc+'</div><div class=detail-point><strong>Contrôle qualité</strong>Dimensions, finitions, résistance et compatibilité à contrôler sur un échantillon avant toute décision.</div><div class=detail-point><strong>Personnalisation</strong>Style HELVEEGEEK noir, rouge et doré à privilégier lorsque cela correspond au produit.</div><div class=detail-point><strong>Disponibilité</strong>Concept de catalogue uniquement : aucun stock ni fournisseur validé pour le moment.</div></div></section><section class=detail-extra><h2>Préparation pour une demande fournisseur</h2><p>Cette fiche sert de base pour demander un devis et un échantillon. Les caractéristiques ci-dessous sont des objectifs de conception, pas des spécifications certifiées.</p><div class=detail-points><div class=detail-point><strong>Référence à présenter</strong><b>'+x[0]+'</b> — concept HELVEEGEEK à étudier.</div><div class=detail-point><strong>Usage recherché</strong>'+desc+'</div><div class=detail-point><strong>Dimensions et matériaux souhaités</strong>'+spec+'</div><div class=detail-point><strong>Personnalisation</strong>Demander les options noir, rouge et doré, le logo HELVEEGEEK, les couleurs disponibles et les frais de personnalisation.</div></div><h3>Questions à poser au fournisseur</h3><ul><li>Quel est le prix d'un échantillon et le prix unitaire pour 10, 50, 100 et 300 pièces ?</li><li>Quelle est la quantité minimale de commande (MOQ) ?</li><li>Quels sont les matériaux exacts, les dimensions, le poids et les variantes disponibles ?</li><li>Peut-on obtenir des photos réelles, une vidéo du produit et une fiche technique ?</li><li>Quels tests, rapports et documents de conformité sont disponibles pour le marché suisse et européen ?</li><li>Quels sont les délais de fabrication, les options d'emballage, la garantie et les conditions d'expédition vers la Suisse ?</li><li>Pour un produit électronique : quelles sont l'alimentation, la connectique, les protections électriques, la batterie éventuelle et les certifications applicables ?</li></ul><p class=muted><strong>À vérifier avant toute commande :</strong> compatibilité exacte, dimensions finales, qualité de l'échantillon, sécurité, conformité et coût total livré. Aucun fournisseur, stock ou tarif n'est encore validé.</p></section><div class=warning>'+t.warning+'</div>';const gallery=document.querySelector('.gallery');
+const galleryPhotos={
+  'Multi-Charge 3':[
+    ['Vue de face','https://static.wixstatic.com/media/b9c778_5273a85a77784197b54dc9caac67b6b4~mv2.jpg'],
+    ['Vue de côté','https://static.wixstatic.com/media/b9c778_84afa9b28ca84ff1a4842f6267d23759~mv2.jpg'],
+    ['Vue arrière','https://static.wixstatic.com/media/b9c778_574701f8e8644c2d8802d6349a4aa707~mv2.jpg'],
+    ['Connectique','https://static.wixstatic.com/media/b9c778_e3cada5268b74282888eda149c90cc56~mv2.jpg'],
+    ['Détail lumineux','https://static.wixstatic.com/media/b9c778_feb777699d9f41d8a799c179572f1138~mv2.jpg'],
+    ['En situation','https://static.wixstatic.com/media/b9c778_9b954dd710be4052865431e0099fa469~mv2.jpg']
+  ],
+  'BAG ARMOR Mini':[
+    ['Vue de face','https://static.wixstatic.com/media/b9c778_dcf09727b56e4eec9616814874707d21~mv2.jpg'],
+    ['Vue de côté','https://static.wixstatic.com/media/b9c778_6c72717f0e2a4ec4be4ebdfbc78278f8~mv2.jpg'],
+    ['Vue arrière','https://static.wixstatic.com/media/b9c778_7bd1b3a5454a42c0b1dec2e59d329817~mv2.jpg'],
+    ['Détails premium','https://static.wixstatic.com/media/b9c778_2b59cbf163ba421faf1041ebc8b9e657~mv2.jpg'],
+    ['Rangement intérieur','https://static.wixstatic.com/media/b9c778_82687b8934c8436b9d93aca08f0256dd~mv2.jpg']
+  ]
+};
+const thumbs=gallery.querySelector('.thumbs');
+if(thumbs&&galleryPhotos[x[0]]){
+  thumbs.innerHTML='';
+  const allPhotos=[['Visuel principal',imageUrl],...galleryPhotos[x[0]]];
+  allPhotos.forEach((photo,index)=>{
+    const btn=document.createElement('button');
+    btn.className='thumb'+(index===0?' active':'');
+    btn.type='button';
+    btn.dataset.view='photo';
+    btn.dataset.src=photo[1];
+    btn.setAttribute('aria-label',photo[0]);
+    btn.title=photo[0];
+    const img=document.createElement('img');
+    img.src=photo[1];
+    img.alt=photo[0]+' — '+x[0];
+    img.loading='lazy';
+    btn.appendChild(img);
+    thumbs.appendChild(btn);
+  });
+}
+const mainPhoto=document.getElementById('mainProductPhoto');if(gallery&&mainPhoto){const lightbox=document.createElement('div');lightbox.className='photo-lightbox';lightbox.innerHTML='<button type="button" aria-label="Fermer">×</button><img alt="Photo produit agrandie"><div class="lightbox-caption">Cliquez sur × ou en dehors de la photo pour fermer</div>';document.body.appendChild(lightbox);const lightboxImg=lightbox.querySelector('img');const closeLightbox=()=>lightbox.classList.remove('open');lightbox.addEventListener('click',e=>{if(e.target===lightbox||e.target.tagName==='BUTTON')closeLightbox()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeLightbox()});mainPhoto.addEventListener('click',()=>{lightboxI
