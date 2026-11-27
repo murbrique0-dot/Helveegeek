@@ -20,7 +20,8 @@ jobs:
         run: |
           cat migration-src/index.part*.txt > index.html
           cat migration-src/produit.part*.txt > produit.html
-          sed -i 's#https://headless-xnwrvdldfuq-murbrique0-140a.wix-site-host.com/#https://murbrique0-dot.github.io/Helveegeek/#g' index.html
+          sed -i 's#https://headless-xnwrvdldfuq-murbrique0-140a.wix-site-host.com/#https://murbrique0-dot.github.io/Helveegeek/#g' index.html produit.html
+          sed -i '/id="wix-site-script"/d' index.html produit.html
           sed -i 's#href="/"#href="./"#g' visuels.html
           cat > robots.txt <<'EOF'
           User-agent: *
